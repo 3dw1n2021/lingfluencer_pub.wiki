@@ -17,6 +17,7 @@
 #### SPRINT 1
    * [Retrospectiva Inception](Retrospectiva-Sprint-Inception)
    * [Estimación  Sprint 1](Reflexión_y_estimación)
+#### Ceremonias
    * [Primera reunión](Primera-Reunion-Sprint-1) 
    * [Segunda reunión](Segunda-Reunion-Sprint-1)
 -----------------
@@ -25,6 +26,7 @@
    * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
    * [Perfilamiento](Perfilamiento)
    * [Micro optimizadores](Micro-optimizadores)
+#### Ceremonias
    * [Primera reunión](Primera-Reunion-Sprint-2) 
    * [Segunda reunión](Segunda-Reunion-Sprint-2)
 -----------------
@@ -33,13 +35,9 @@
    * [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
    * [Perfilamiento](Perfilamiento)
    * [Micro optimizadores](Micro-optimizadores)
-   * [Diseño arquitectónico](Arquitectura)
-   * [Estrategia de pruebas](Estrategia_de_pruebas)
-   * [Accesibilidad y buenas prácticas](Accesibilidad_y_buenas_prácticas)
-   * [Reflexión de la estimación y grafica de la velocidad](Reflexión_y_estimación)
-   * [Resultados pruebas de accesibilidad App Sprint v2.0](Pruebas_accesibilidad_v2.0)
-   * [Resultados pruebas de accesibilidad App Sprint v3.0](Pruebas_accesibilidad_v3.0)
-
+   * [Resultados pruebas de accesibilidad](Pruebas_accesibilidad_v2.0)
+#### Ceremonias
+   * [Reflexión de la estimación y grafica de la velocidad Sprint 3](Reflexión_y_estimación)
    * [Primera reunión](Primera-Reunion-Sprint-3) 
    * [Segunda reunión](Segunda-Reunion-Sprint-3)
 

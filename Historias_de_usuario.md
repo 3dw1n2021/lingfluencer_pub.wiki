@@ -1,5 +1,5 @@
-| Identificador  | Nombre            | Descripción     |
-|----------------|-------------------|-----------------|
+| Identificador  | Nombre            | Descripción     | Tecnologia     |
+|----------------|-------------------|-----------------|-----------------|
 |  [HU01](HU01)| Iniciar la App| Como usuario estudiante quiero abrir la aplicación de lingfluencer para realizar mis tareas. | 
 |  [HU02](HU01)| Consultar catálogo de opciones | Como usuario estudiante quiero navegar de opciones para seleccionar lo que quiero. | 
 |  [HU03](HU03)| Consultar el listado de challenges | Como usuario estudiante quiero ver el listado de challenge que me interesan. | 

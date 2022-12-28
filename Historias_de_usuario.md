@@ -6,3 +6,4 @@
 |  [HU04](HU04)| Consultar la información detallada de challenge | Como usuario estudiante quiero ver el detalle de un challenge para poder enviar mi trabajo | Power BI  - Sharepoint| 
 |  [HU05](HU05)| Registrar un formulario | Como usuario estudiante quiero adjuntar un trabajo | Gmail  - Sharepoint| 
 |  [HU06](HU06)| Adjuntar un formulario | Como usuario estudiante quiero adjuntar un trabajo | Gmail  - Sharepoint| 
+https://www.youtube.com/watch?v=qGTKx2Hi1XI 

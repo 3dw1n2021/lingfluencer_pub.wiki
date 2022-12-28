@@ -1,8 +1,9 @@
 | Identificador  | Nombre            | Descripción     |
 |----------------|-------------------|-----------------|
-|  [HU01](HU01)| Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan. | 
-|  [HU02](HU02)| Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él. | [@edwin15torres](https://github.com/edwin15torres) |
-|  [HU03](HU03)| Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan. | [@ARussiMISO](https://github.com/ARussiMISO) |
+|  [HU01](HU01)| Iniciar la App| Como usuario estudiante quiero abrir la aplicación de lingfluencer para realizar mis tareas. | 
+|  [HU02](HU01)| Consultar catálogo de opciones | Como usuario estudiante quiero navegar de opciones para seleccionar lo que quiero. | 
+|  [HU03](HU03)| Consultar el listado de challenges | Como usuario estudiante quiero ver el listado de challenge que me interesan | 
+
 |  [HU04](HU04)| Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. | [@ARussiMISO](https://github.com/ARussiMISO) |
 |  [HU05](HU05)| Consultar el listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. | [@ylozadaga](https://github.com/ylozadaga) |
 |  [HU06](HU06)| Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | [@ylozadaga](https://github.com/ylozadaga) |

@@ -1,4 +1,4 @@
-# Welcome to the lingfluencer_pub wiki!
+# Welcome to the lingfluencer wiki!
 ## App móvil 
 
 ***
